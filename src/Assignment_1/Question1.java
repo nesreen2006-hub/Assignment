@@ -1,6 +1,4 @@
-import java.util.Arrays;
-
-public class CloneArray {
+public class Question1 {
     public static void main(String[] args) {
         int[] original = {10, 20, 30, 40, 50};
 
