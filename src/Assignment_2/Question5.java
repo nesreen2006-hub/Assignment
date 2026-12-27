@@ -1,6 +1,8 @@
 package Assignment_2;
 
 public class Question5 {
+    private ConcatenateLists other;
+
     static class Node {
         int data;
         Node next;
@@ -18,6 +20,7 @@ public class Question5 {
     }
 
     public void concatenate(ConcatenateLists other) {
+        this.other = other;
         if (head == null) { head = other.head; return; }
         if (other.head == null) return;
         Node temp = head;
